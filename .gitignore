@@ -1,0 +1,56 @@
+# 模型文件
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+
+# 数据集大文件
+*.jsonl
+*.csv
+*.xlsx
+
+# 目录
+output/
+merged/
+__pycache__/
+*.egg-info/
+
+# 日志文件
+*.log
+*.txt
+
+# 临时文件
+*.tmp
+*.temp
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Python缓存
+*.pyc
+*.pyo
+
+# 环境变量
+.env
+.env.*
+!.env.example
+
+# Docker
+docker-compose.override.yml
+
+# 编辑器
+.vscode/
+.idea/
+*.iml
+
+# 模型目录
+Models/
+ollama_model/
+
+# 原始文档目录（PDF文件较大，可手动下载）
+智能体互联/
+
